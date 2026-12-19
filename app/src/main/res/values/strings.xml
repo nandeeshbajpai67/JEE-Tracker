@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Orbit</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_syllabus">Syllabus</string>
+    <string name="nav_revisions">Revisions</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_refresh_quote">Show another quote</string>
+    <string name="cd_revision_alert">View due revisions</string>
+    <string name="cd_add_chapter">Add custom chapter</string>
+    <string name="cd_search">Search chapters</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_toggle_complete">Toggle chapter completion</string>
+    <string name="cd_expand_chapter">Expand subtopics</string>
+    <string name="cd_delete_custom">Delete custom chapter</string>
+</resources>
