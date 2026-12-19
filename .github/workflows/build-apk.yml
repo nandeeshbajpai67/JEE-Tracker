@@ -23,6 +23,20 @@ jobs:
       - name: Verify pre-installed Android SDK
         run: echo "ANDROID_HOME=$ANDROID_HOME"
 
+      - name: Generate debug keystore if missing
+        run: |
+          if [ ! -f debug.keystore ]; then
+            keytool -genkeypair \
+              -keystore debug.keystore \
+              -storepass android \
+              -keypass android \
+              -alias androiddebugkey \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
       - name: Make Gradle wrapper executable
         run: chmod +x gradlew
 
